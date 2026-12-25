@@ -8,6 +8,8 @@ Built for AVISHKAR'26 (24-hour hackathon), problem #24: *Risk-Based Authenticati
 
 > **Synthetic data only.** Every customer, balance, device, location and attack in this repository is made up (account references start with `SYN-`). No real money, personal data or bank systems are involved, and this is a prototype, not a production system.
 
+**Live demo:** [vercel-demo-beta-beige.vercel.app](https://vercel-demo-beta-beige.vercel.app) — a hosted demonstration of SecureSynth. The demo is separate from this repository's local setup and uses synthetic scenarios only.
+
 ![The Command Centre showing a live session scored against the customer's own baseline](docs/screenshots/app/console-01-intelligence.jpg)
 
 ## Why we built it
